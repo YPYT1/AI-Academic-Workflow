@@ -1,0 +1,30 @@
+﻿10-1 农业基础设施,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5
+ Agricultural Fundamental Facilities,,,,,
+,,,,,
+项目  Item,2000.0,2010.0,2020.0,2023.0,2024.0
+农业机械使用,,,,,
+Use of Motorized Cultivation,,,,,
+  机耕地面积(千公顷),405.49,908.68,951.105,1006.7626,1012.0977
+    Cultivated Areas by Tractors(1000 hectares),,,,,
+  机械播种面积(千公顷),1.95,25.77,258.329,327.2828,355.6208
+    Sown Area by Machinery(1000 hectares),,,,,
+  机械收获面积(千公顷),18.48,222.74,601.467,655.771,669.7811
+    Cut Area by Machinery(1000 hectares),,,,,
+化肥施用量(万吨),,,,,
+Consumption of Chemical Fertilizer(10000 tons),,,,,
+  按折纯量计算,123.3311,121.0372,100.8056,89.152,86.4391
+    by Pure,,,,,
+    氮肥,55.6574,47.74,36.7976,31.274,30.2301
+        Nitrogenous Fertilizer,,,,,
+    磷肥,16.828,17.06,14.1107,12.22,11.8007
+        Phosphate Fertilizer,,,,,
+    钾肥,23.7751,24.67,19.6625,17.31,16.7909
+        Potash Fertilizer,,,,,
+    复合肥,27.0706,31.56,30.2348,28.349,27.6174
+        Compound Fertilizer,,,,,
+农用塑料薄膜使用量(万吨),2.1152,5.7053,5.1824,4.33,4.25
+Consumption of Agricultural Plastic Film(10000 tons),,,,,
+#地膜使用量,0.9832,2.66,2.553,2.22,2.16
+    Consumption of Agricultural Plastic Film,,,,,
+农用柴油使用量(万吨),47.9474,83.17,78.3513,74.03,73.28
+Consumption of Agricultural Diesel(10000 tons),,,,,
